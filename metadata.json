@@ -1,0 +1,7 @@
+{
+  "name": "Post Web Developer By Sagor",
+  "description": "A modern social media post generator with profile customization and downloadable preview cards.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
